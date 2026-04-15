@@ -1,4 +1,4 @@
-````md
+
 # Query Kafka API (Spring Boot)
 
 This project exposes a REST API that:
@@ -17,7 +17,7 @@ This project exposes a REST API that:
 1. Start all required services:
 ```bash
 docker compose up -d
-````
+```
 
 2. Access Cloud DBeaver at:
    http://localhost:8978
